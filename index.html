@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اولاد حماده لهندسة الالومنتال</title>
+    <link rel="icon" href="./image/aluminum-worker-logo.png">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+
+    <nav class="navbar navbar-light navbar-expand-lg">
+        <div class="container">
+            <div class="navbar-brand">
+                <img src="./image/aluminum-worker-logo.png" alt="logo" class="img-fluid rounded" width="100">
+            </div>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="navbar-collapse collapse text-center " id="nav">
+                <ul class="navbar-nav d-flex justify-content-center w-100">
+                    <li class="nav-item">
+                        <div class="dropdown mt-2">
+                            <a href="" class="dropdown-toggle" data-bs-toggle="dropdown">اتصل بنا</a>
+                            <div class="dropdown-menu overflow-hidden pe-4">
+                                <a href="#contact" data-bs-toggle="offcanvas" data-bs-target="#slide" class="dropdown-item rounded">تواصل معنا</a>
+                                <a href="#bookus" class="dropdown-item rounded">اطلب حجز الان</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="#services" class="nav-link ">الخدمات</a></li>
+                    <li class="nav-item"><a href="#customs" class="nav-link ">العملاء</a></li>
+                    <li class="nav-item"><a href="#product" class="nav-link ">منتجات</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link ">عنا</a></li>
+                    <li class="nav-item"><a href="index.html" class="nav-link ">الرئيسية</a></li>
+                </ul>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#slide" data-bs-toggle="offcanvas" class="icon nav-link"><i class="fa-solid fa-user"></i></a></li>
+                    <li class="nav-item"><a href="" class="icon nav-link"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- slide info -->
+    <aside>
+        <div class="offcanvas offcanvas-end" id="slide">
+            <div class="offcanvas-header">
+                <h4 class="offcanvas-title">معلوماتك حول الموقع</h4>
+                <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body text-end">
+                <h5>:اسم المستخدم</h5>
+                <span id="name">ضيف</span>
+                <h5>:البريد الالكتروني</h5>
+                <span id="email">غير معرف</span>
+                <a href="#login" data-bs-toggle="modal" id="btnlogin"  class="btn d-grid slidebtn btn-lg my-4 w-75 m-auto">سجل دخولك</a>
+                <div id="contact">
+                    <hr>
+                    <h5 class="my-4 text-center">تواصل معنا</h5>
+                    <form action="https://formspree.io/f/xkgvndoa" id="my-form" method="post" class="gap-3 row container">
+                        <label for="">:الاسم</label>
+                        <input type="text" name="username" id="username" class="form-control" required>
+                        <label for="">:البريد الالكتروني</label>
+                        <input type="email" name="useremail2" id="useremail2" class="form-control" required>
+                        <label for="">:الرسالة</label>
+                        <textarea name="messages" id="messages" cols="30" rows="10" class="form-control" required></textarea>
+                        <button type="submit" class="btn">ارسال</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </aside>
+    <!-- form login -->
+    <article>
+        <div class="modal" id="login">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title">تسجيل الدخول</h4>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="./php/login.php" method="post" class="d-grid gap-3">
+                            <input type="text" name="username1" id="username1" placeholder="اسم المستخدم" class="form-control" required>
+                            <input type="email" name="email" id="useremail" placeholder="البريد الالكتروني" class="form-control" required>
+                            <input type="password" name="password" id="" placeholder="كلمة المرور" class="form-control" required>
+                            <button type="submit" onclick="save()" class="btn" >حفظ \ سجل</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+    <!-- navigation -->
+    <header class="mt-3">
+        <h1>
+            <p>اهلا بك في موقعنا</p>
+            اولاد حماده لهندسة الالومنتال
+        </h1>
+    </header>
+    <!-- header -->
+    
+    <main>
+        <section class="my-4" id="about">
+            <div class="container text-center">
+                <h1 class="my-4">عنا</h1>
+                <div class="row">
+                    <div class="col-lg-6 align-content-center fs-5">
+                        <p>
+                            .نحن ورشة متخصصة في تنفيذ جميع اعمال الالومنيوم بدقة و جوده عالية 
+                        </p>
+                        <p>
+                            نقدم خدمات تصميم وتصنيع و تركيب مطابخ الومنيوم عصرية, شبابيك و واجهات باشكال متعددة, و ابواب الومنيوم قوية تناسب جميع الاحتياجات 
+                        </p>
+                        <p>
+                            خبرتنا تمتد لسنوات في تقديم حلول متينة و عملية, مع استخدام خامات عالية الجودة, و تنفيذ علي اعلي مستوي من الحرفية و الاتقان 
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="./image/about.webp" alt="about" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- about -->
+        <section class="my-5" id="product">
+            <div class="container text-center">
+                <h1 class="my-4">منتجاتنا</h1>
+                <div class="swiper p-4 ">
+                    <div class="swiper-wrapper ">
+                        <div class="swiper-slide col-3 p-3">
+                            <div class="card p-3">
+                                <img src="./image/door.jpg" class="img-fluid card-img-top w-50 m-auto rounded" alt="door">
+                                <h3 class="card-title">باب الومنيوم</h3>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        باب الومنيوم قوي وخفيف يناسب كل الديكورات
+                                    </p>
+                                    <button class="btn"><i class="fa-solid fa-cart-plus"></i> اضف الي السلة</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide col-3 p-3">
+                            <div class="card p-3">
+                                <img src="./image/window.jpg" class="img-fluid card-img-top image  m-auto rounded" alt="window">
+                                <h3 class="card-title">شباك الومنيوم</h3>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        شباك الومنيوم ، مقاوم للصدا و للعوامل الجاوية، يعطي مظهرًا أنيقًا كما أنه سهل التنظيف
+                                    </p>
+                                    <button class="btn"><i class="fa-solid fa-cart-plus"></i> اضف الي السلة</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide col-3 p-3">
+                            <div class="card p-3">
+                                <img src="./image/kitchen.jpg" class="img-fluid image  card-img-top w-50 m-auto rounded" alt="kitchen">
+                                <h3 class="card-title">مطبخ الومنيوم</h3>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        مطبخ الومنيوم بتصميم حصري حدیث
+                                    </p>
+                                    <button class="btn"><i class="fa-solid fa-cart-plus"></i> اضف الي السلة</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide col-3 p-3 ">
+                            <div class="card  p-3 bg-secondary card-more">
+                                <div>
+                                    <h1 class="card-title">لمشاهدة المزيد</h1>
+                                    <div class="card-body">
+                                        <span class="iconcard"><i class="fa-solid fa-hand-point-right"></i></span>
+                                        <a href="https://www.pinterest.com/search/pins/?q=%D8%A7%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85%20%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A%D9%83%20%D8%A7%D8%A8%D9%88%D8%A7%D8%A8&rs=typed" class="btn btn-more" target="_blank">اضغط هنا</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    
+                </div>
+            </div>
+        </section>
+        <!-- product -->
+        <section id="customs">
+            <div class="container text-center">
+                <h1 class="mb-5">العملاء</h1>
+                <div class="row ">
+                    <div class="col-lg-3 p-3">
+                        <div class="card p-3">
+                            <h4>عبد الرحمن</h4>
+                            <p>بصراحة بسم الله ما شاء الله عليك يا عم محمد شغل عشرة علي عشرة</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 p-3">
+                        <div class="card p-3">
+                            <h4>محمد احمد</h4>
+                            <p>تعامل في قمة الاحترام، وشغل متين شكلاً ومضمونًا. أشكركم على مجهودكم الكبير، وإن شاء الله هيكون في تعامل تاني بينا</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 p-3">
+                        <div class="card p-3">
+                            <h4>انور محمد</h4>
+                            <p>بجد أنا مبسوط جدًا من شغلكم في الألومنيوم، شغل نضيف ومحترم والتسليم في المعاد. ربنا يكرمكم، وأنا أكيد هرشّحكم لأي حد أعرفه محتاج</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 p-3">
+                        <div class="card p-3">
+                            <h4>يوسف</h4>
+                            <p>بجد شغل جامد جدًا 👌، التسليم كان سريع والتعامل معاكم راقي. الأسعار حلوة مقارنة بالجودة. إن شاء الله أي شغل تاني هحتاجه في الألومنيوم هكلمكم على طول</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- customs -->
+        <section id="services">
+            <div class="container text-center my-5">
+                <h1>خدماتنا</h1>
+                <p>نقدّم في ورشتنا مجموعة متنوعة من خدمات الألومنيوم بجودة عالية</p>
+                <div class="row ">
+                    <div class="col-lg-4 p-2 card-ser">
+                        <div class="card ">
+                            <div class="card-body align-content-center">
+                                <h4 class="card-title">تركيب أبواب وشبابيك ألومنيوم</h4>
+                                <p class="card-text">بأحدث التصميمات العصرية وبمقاسات تناسب جميع الاحتياجات.</p>
+                            </div>
+                        </div>
+                        <div class="card-show-ser rounded">
+                            <a href="tel:+201006137966" title="اتصل بنا"><i class="fa-solid fa-phone"></i></a>
+                            <a href="#bookus" title="احجز معنا"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 p-2 card-ser">
+                        <div class="card  ">
+                            <div class="card-body align-content-center">
+                                <h4 class="card-title">تنفيذ واجهات زجاج وألومنيوم</h4>
+                                <p class="card-text">تعطي المباني شكلاً عصريًا أنيقًا مع قوة ومتانة.</p>
+                            </div>
+                        </div>
+                        <div class="card-show-ser rounded">
+                            <a href="tel:+201006137966" title="اتصل بنا"><i class="fa-solid fa-phone"></i></a>
+                            <a href="#bookus" title="احجز معنا"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 p-2 card-ser">
+                        <div class="card ">
+                            <div class="card-body align-content-center">
+                                <h4 class="card-title">مطابخ ألومنيوم</h4>
+                                <p class="card-text">تصميمات عصرية، سهلة التنظيف ومناسبة للاستخدام اليومي.</p>
+                            </div>
+                        </div>
+                        <div class="card-show-ser rounded">
+                            <a href="tel:+201006137966" title="اتصل بنا"><i class="fa-solid fa-phone"></i></a>
+                            <a href="#bookus" title="احجز معنا"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 p-2 card-ser">
+                        <div class="card ">
+                            <div class="card-body align-content-center">
+                                <h4 class="card-title">صيانة وإصلاح</h4>
+                                <p class="card-text">إصلاح الأعطال والتجديد للحفاظ على أفضل أداء لشبابيك وأبواب الألومنيوم.</p>
+                            </div>
+                        </div>
+                        <div class="card-show-ser rounded">
+                            <a href="tel:+201006137966" title="اتصل بنا"><i class="fa-solid fa-phone"></i></a>
+                            <a href="#bookus" title="احجز معنا"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 p-2 card-ser">
+                        <div class="card ">
+                            <div class="card-body align-content-center">
+                                <h4 class="card-title">تصميمات خاصة حسب الطلب</h4>
+                                <p class="card-text">تنفيذ أفكارك الخاصة بما يناسب ذوقك واحتياجاتك</p>
+                            </div>
+                        </div>
+                        <div class="card-show-ser rounded">
+                            <a href="tel:+201006137966" title="اتصل بنا"><i class="fa-solid fa-phone"></i></a>
+                            <a href="#bookus" title="احجز معنا"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- services -->
+        <section id="bookus">
+            <div class="container ">
+                <h1 class="my-5 text-center">احجز الآن موعد</h1>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d11484.099055249646!2d32.49800753501868!3d30.003543910157507!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sar!2seg!4v1756156327542!5m2!1sar!2seg" class="w-100" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-lg-6">
+                        <form action="./php/reservations.php" method="post" class="text-end">
+                            <div class="row ">
+                                <div class="col-lg-6 p-2">
+                                    <label for="" class="">الاسم بالكامل</label>
+                                    <input type="text" name="name" id="" class="form-control text-end" required title="ادخل الاسم بالكامل">
+                                </div>
+                                <div class="col-lg-6 p-2">
+                                    <label for="" class="">رقم التليفون</label>
+                                    <input type="tel" name="phone" id="" class="form-control text-end" required  pattern="^01[0-9]{9}$" title="ادخل رقم الهاتف الصحيح">
+                                </div>
+                                <div class="col-lg-6 p-2">
+                                    <label for="" class="">العنوان</label>
+                                    <input type="text" name="address" id="" class="form-control text-end" required title="ادخل العنوان الصحيح">
+                                </div>
+                                <div class="col-lg-6 p-2">
+                                    <label for="" class="">الموعد</label>
+                                    <input type="datetime-local" name="date" id="" class="form-control text-end" required title="حدد موعد مناسب لك">
+                                </div>
+                            </div>
+                            <label for="" class="text-end">الرسالة</label>
+                            <textarea name="message" id="" cols="30" rows="10" class="form-control my-3 text-end" required></textarea>
+                            <button type="submit" class="btn btn-lg d-block w-25 m-auto">ارسال</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- form & map -->
+        <!-- scroll -->
+        <button class="btn scroll" id="scroll" onclick="scrollup()"><i class="fa-solid fa-arrow-up"></i></button>
+    </main>
+    <footer class="text-center mt-5 p-2">
+        <h3>يمكنك متابعتنا علي مواقع التواصل الاجتماعي</h3>
+        <div class="d-flex justify-content-center my-3 align-items-baseline">
+            <a  href="https://www.facebook.com/share/1798Xdho1j/" target="_blank"><img src="./image/facebook.webp" class="img-fluid" width="40" height="50" alt="facebook"></a>
+            <a href="https://wa.me/+201006137966" target="_blank"><img src="./image/Logo-WhatsApp.png" class="img-fluid " width="50" height="50" alt="whatsapp"></a>
+        </div>
+        <p>@copyright 2026 اولاد حماده لهندسة الالومنتال </p>
+        <p>Designed by <a href="https://www.facebook.com/share/1AuBBjcwTB/" target="_blank" class="link-light">Hamada-Mahmoud</a> <a href="https://github.com/Hamada642008" target="_blank" class="link-light">-Hamada</a> </p>
+    </footer>
+    <!-- footer -->
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+    
+    
+
+</body>
+</html>
+
